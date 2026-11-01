@@ -41,6 +41,7 @@ Network diagnostic & monitoring tools and commands
 | `bandwhich` | Per-process bandwidth usage |
 | `iftop` / `nethogs` | Live interface/process traffic |
 | `curl -w '@timing.txt'` | Per-request latency breakdown |
+| [Kilobat CLI](https://github.com/seifip/kilobat-cli) | macOS CLI network diagnostics: connection checks + Clash-compatible proxy controller queries (GPL-3.0, macOS 14+) |
 
 ## 🔥 Firewalling (per OS)
 
