@@ -11,7 +11,7 @@ Network diagnostic & monitoring tools and commands
 | `tcpdump -i any -n port 443` | Live packet capture filtered by port |
 | `tshark -i en0 -Y dns` | Wireshark's CLI with display filters |
 | `ngrep -q 'password'` | grep packets as they fly by |
-| [Snitch](https://github.com/aixisstudio/Snitch) | GUI: every connection → process, country, block in one click |
+| [Wiretap](https://github.com/aixisstudio/Wiretap) | GUI: every connection → process, country, block in one click |
 
 ## 🔎 Discover
 
@@ -96,7 +96,7 @@ Network diagnostic & monitoring tools and commands
 | [Bettercap](https://github.com/bettercap/bettercap) | The Swiss-army MITM framework |
 
 ---
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Snitch](https://github.com/aixisstudio/Snitch), the open-source application firewall.
+Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
 
 ## License
 
